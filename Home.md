@@ -1,3 +1,3 @@
 # Reference papers:
-https://arxiv.org/pdf/1708.01530.pdf
+DES 3x2pt: https://arxiv.org/pdf/1708.01530.pdf
 
