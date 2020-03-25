@@ -14,4 +14,41 @@
   - `Omega_b=0.0479, h=0.685, n_s=0.973, sigma8=0.821, Omega_m=0.260`
   - `b1=1.41, b2=1.60, b3=1.60, b4=1.91, b5=1.96` (Linear galaxy biases)
 
+# Scale cuts
+* We have computed the scale cuts as the minimum ell that comes from `kmax = 0.1 h^-1 Mpc^-1` or a maximum relative difference between the Cl's computed with and without baryonic effects (`reldev = baryons/nobaryons - 1 > reldev_max`):
+* If `reldev_max = 2%`:
+  - gc0 - X: [0, 145]
+  - gc1 - X: [0, 225]
+  - gc2 - X: [0, 298]
+  - gc3 - X: [0, 371]
+  - gc4 - X: [0, 435]
+  - wl0 - wl0: [0, 101]
+  - wl0 - wl1: [0, 115]
+  - wl0 - wl2: [0, 129]
+  - wl0 - wl3: [0, 137]
+  - wl1 - wl1: [0, 135]
+  - wl1 - wl2: [0, 156]
+  - wl1 - wl3: [0, 167]
+  - wl2 - wl2: [0, 188]
+  - wl2 - wl3: [0, 207]
+  - wl3 - wl3: [0, 235]
+  - wl0 - PLAcv: [8, 172]
+  - wl1 - PLAcv: [8, 210]
+  - wl2 - PLAcv: [8, 263]
+  - wl3 - PLAcv: [8, 325]
+* If `maxreldev = 5%` the following are modified:
+  - wl0-wl0: [0, 178]
+  - wl0-wl1: [0, 203]
+  - wl0-wl2: [0, 228]
+  - wl0-wl3: [0, 241]
+  - wl1-wl1: [0, 238]
+  - wl1-wl2: [0, 274]
+  - wl1-wl3: [0, 294]
+  - wl2 -wl2: [0, 328]
+  - wl2-wl3: [0, 361]
+  - wl3-wl3: [0,410]
+  - wl0-PLAcv: [8, 303]
+  - wl1-PLAcv: [8, 366]
+  - wl2-PLAcv: [8, 452]
+  - wl3-PLAcv: [8, 560]
 
