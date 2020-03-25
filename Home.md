@@ -15,6 +15,7 @@
   - `b1=1.41, b2=1.60, b3=1.60, b4=1.91, b5=1.96` (Linear galaxy biases)
 
 # Scale cuts
+* Computed with `Cls/cls_scale_cuts.py`
 * The lowest ell for the Cl's with the PLAcv field is `lmin = 8` as explained in Planck 2015 lensing paper.
 * We have computed the upper scale cuts as the minimum ell that comes from `kmax = 0.1 h^-1 Mpc^-1` or a maximum relative difference between the Cl's computed with and without baryonic effects (`reldev = baryons/nobaryons - 1 > reldev_max`)
 * If `reldev_max = 2%`:
