@@ -16,6 +16,7 @@
 
 # Scale cuts
 * We have computed the scale cuts as the minimum ell that comes from `kmax = 0.1 h^-1 Mpc^-1` or a maximum relative difference between the Cl's computed with and without baryonic effects (`reldev = baryons/nobaryons - 1 > reldev_max`):
+* The lowest ell for the Cl's with the PLAcv field is `lmin = 8` as explained in Planck 2015 lensing paper.
 * If `reldev_max = 2%`:
   - gc0 - X: [0, 145]
   - gc1 - X: [0, 225]
