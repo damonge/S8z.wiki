@@ -18,7 +18,7 @@
 * Computed with `Cls/cls_scale_cuts.py`
 * The lowest ell for the Cl's with the PLAcv field is `lmin = 8` as explained in Planck 2015 lensing paper.
 * We have computed the upper scale cuts as the minimum ell that comes from `kmax = 0.1 h^-1 Mpc^-1` or a maximum relative difference between the Cl's computed with and without baryonic effects (`reldev = baryons/nobaryons - 1 > reldev_max`)
-* If `reldev_max = 2%`:
+* If `reldev_max = 2%` the length of the Cl vector is `326` given by the following ell cuts:
   - gc0 - X: [0, 145]
   - gc1 - X: [0, 225]
   - gc2 - X: [0, 298]
@@ -38,7 +38,7 @@
   - wl1 - PLAcv: [8, 210]
   - wl2 - PLAcv: [8, 263]
   - wl3 - PLAcv: [8, 325]
-* If `maxreldev = 5%` the following are modified:
+* If `maxreldev = 5%` the length of the Cl vector is `380` given by the new modified ell cuts:
   - wl0-wl0: [0, 178]
   - wl0-wl1: [0, 203]
   - wl0-wl2: [0, 228]
