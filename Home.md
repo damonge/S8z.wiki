@@ -14,6 +14,9 @@
   - `Omega_b=0.0479, h=0.685, n_s=0.973, sigma8=0.821, Omega_m=0.260`
   - `b1=1.41, b2=1.60, b3=1.60, b4=1.91, b5=1.96` (Linear galaxy biases)
 
+# Bandpowers
+ * Linear first, then logarithmic: `[0, 30, 60, 90, 120, 150, 180, 210, 240, 272, 309, 351, 398, 452, 513, 582, 661, 750, 852, 967, 1098, 1247, 1416, 1608, 1826, 2073, 2354, 2673, 3035, 3446, 3914, 4444, 5047, 5731, 6508, 7390, 8392, 9529, 10821, 12288]`
+
 # Scale cuts
 * Computed with `Cls/cls_scale_cuts.py`
 * The lowest ell for the Cl's with the PLAcv field is `lmin = 8` as explained in Planck 2015 lensing paper.
