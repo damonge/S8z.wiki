@@ -59,6 +59,7 @@
   - wl3-PLAcv: [8, 560]
 
 # Main equations
+* Clustering: <img src="https://render.githubusercontent.com/render/math?math=\delta=\frac{N_p}{\bar{N}_p w_p} -1">, with <img src="https://render.githubusercontent.com/render/math?math=\bar{N}=\frac{\sum_p N_p}{\sum_p w_p}">.
+
 * Shear: DES sample has a non-zero mean ellipticity
-<img src="https://render.githubusercontent.com/render/math?math=\langle%20e_\alpha\rangle%20\sim%2010^{-4}"> [1708.01533]. The ellipticity components maps are obtained by
-  - <img src="https://render.githubusercontent.com/render/math?math=e_\alpha%20(p)%20=%20\left[\frac{(we_\alpha)(p)}{w(p)}-\langle%20e_\alpha%20\rangle_{z_i}\right]\frac{1}{1%2B\langle%20m%20\rangle}">
+<img src="https://render.githubusercontent.com/render/math?math=\langle%20e_\alpha\rangle%20\sim%2010^{-4}"> [1708.01533]. The ellipticity components maps are obtained by <img src="https://render.githubusercontent.com/render/math?math=e_\alpha%20(p)%20=%20\left[\frac{(we_\alpha)(p)}{w(p)}-\langle%20e_\alpha%20\rangle_{z_i}\right]\frac{1}{1%2B\langle%20m%20\rangle}">.
