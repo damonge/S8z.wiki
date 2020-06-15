@@ -18,6 +18,10 @@
 # Bandpowers
  * Linear first, then logarithmic: `[0, 30, 60, 90, 120, 150, 180, 210, 240, 272, 309, 351, 398, 452, 513, 582, 661, 750, 852, 967, 1098, 1247, 1416, 1608, 1826, 2073, 2354, 2673, 3035, 3446, 3914, 4444, 5047, 5731, 6508, 7390, 8392, 9529, 10821, 12288]`
 
+# Power spectra
+* Computed with `Cls/compute_cls_from_map_all.py`
+* Galaxy clustering mask cut: 0.5
+
 # Scale cuts
 * Computed with `Cls/cls_scale_cuts.py`
 * The lowest ell for the Cl's with the PLAcv field is `lmin = 8` as explained in Planck 2015 lensing paper.
