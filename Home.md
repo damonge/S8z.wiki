@@ -5,9 +5,12 @@
 * DES comic shear: https://arxiv.org/pdf/1708.01538.pdf
 * DES WL shape catalogs: https://arxiv.org/pdf/1708.01533.pdf
 * Planck 2015 lensing: https://arxiv.org/pdf/1502.01591.pdf
+* KV450 paper: https://arxiv.org/pdf/1812.06076.pdf
 
 # Data repositories:
 * DES Y1: https://des.ncsa.illinois.edu/releases/y1a1
+* KV450: http://kids.strw.leidenuniv.nl/DR3/kv450data.php
+* KV450 science products: http://kids.strw.leidenuniv.nl/cosmicshear2018.php
 
 # Fiducial cosmology:
 * For the old Gaussian covariance matrix (note that we'll need to regenerate the Gaussian covariance so we compute both parts consistently - i.e. these numbers will change):
