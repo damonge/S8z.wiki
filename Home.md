@@ -13,11 +13,17 @@
 * KV450 science products: http://kids.strw.leidenuniv.nl/cosmicshear2018.php
 
 # Fiducial cosmology:
-* For the old Gaussian covariance matrix (note that we'll need to regenerate the Gaussian covariance so we compute both parts consistently - i.e. these numbers will change):
-  - `Omega_c=0.2501, Omega_b=0.0479, h=0.685, sigma8=0.805, n_s=0.973`
-* For the new Gaussian covariance and the Non-Gaussian parts (sigma8, Omega_m and biases from DES 5x2pt Section V.C and Table II, respectively):
-  - `Omega_b=0.0479, h=0.685, n_s=0.973, sigma8=0.821, Omega_m=0.260`
-  - `b1=1.41, b2=1.60, b3=1.60, b4=1.91, b5=1.96` (Linear galaxy biases)
+* ~~For the old Gaussian covariance matrix (note that we'll need to regenerate the Gaussian covariance so we compute both parts consistently - i.e. these numbers will change)~~:
+  - ~~`Omega_c=0.2501, Omega_b=0.0479, h=0.685, sigma8=0.805, n_s=0.973`~~
+* ~~For the new Gaussian covariance and the Non-Gaussian parts (sigma8, Omega_m and biases from DES 5x2pt Section V.C and Table II, respectively)~~:
+  - ~~`Omega_b=0.0479, h=0.685, n_s=0.973, sigma8=0.821, Omega_m=0.260`~~
+  - ~~`b1=1.41, b2=1.60, b3=1.60, b4=1.91, b5=1.96` (Linear galaxy biases)~~
+* The final, correctly estimated, Gaussian covariance matrix have been computed with the fiducial cosmology of Planck 2018 in Table 2 of 1807.06209 (more details in `data_recompute_newfid.yml`):
+  - `Omega_c=0.2640, Omega_b=0.0493, h=0.6736, n_s=0.9649, sigma8=0.8111`
+  - `b1=1.48, b2=1.76, b3=1.78, b4=2.19, b5=2.23`
+* The non-Gaussian part of the covariance matrix was computed with the same fiducial cosmology and the following biases:
+  - `b1=1.41, b2=1.60, b3=1.60, b4=1.91, b5=1.96`
+We had to increase the biases for the Gaussian part to match the amplitude of the BF power spectra (focusing on the bins that enter in the MCMC).
 
 # Bandpowers
  * Linear first, then logarithmic: `[0, 30, 60, 90, 120, 150, 180, 210, 240, 272, 309, 351, 398, 452, 513, 582, 661, 750, 852, 967, 1098, 1247, 1416, 1608, 1826, 2073, 2354, 2673, 3035, 3446, 3914, 4444, 5047, 5731, 6508, 7390, 8392, 9529, 10821, 12288]`
